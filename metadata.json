@@ -1,0 +1,8 @@
+{
+  "name": "LiveKit Agent Connect",
+  "description": "A professional frontend application to connect local media to a remote LiveKit agent on a VPS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
